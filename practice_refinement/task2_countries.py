@@ -33,7 +33,8 @@ while True:
         if country in capital_cities:
             print("Apologies, country already exists.")
         else:
-            capital_cities[country] = "'capital city still unknown'"
+            capitalnew = input("What is the capital of the country?")
+            capital_cities[country] = capitalnew
             print(f"Our new dictionary: {capital_cities}. Thank you for your contribution")
             break
     while True:
